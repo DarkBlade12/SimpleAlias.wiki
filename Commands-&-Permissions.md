@@ -4,7 +4,7 @@
 
 * `/sa multiple <name> <command1#command2...>` - Creates a multiple command alias.
 
-* `/sa text <name> <line1#line2...>` - Create a text alias.
+* `/sa text <name> <line1#line2...>` - Creates a text alias.
 
 * `/sa delete <name>` - Deletes an existing alias.
 
@@ -39,6 +39,12 @@
 `SimpleAlias.details` - Permission to use the `/sa details` command.
 
 `SimpleAlias.reload` - Permission to use the `/sa reload` command.
+
+`SimpleAlias.alias.*` - Permission to use all aliases which require a permission.
+
+`SimpleAlias.bypass.cooldown` - Permission to bypass cooldowns of aliases.
+
+`SimpleAlias.*` - Permission which inherits **all SimpleAlias permissions.**
 
 ***
 
