@@ -6,3 +6,7 @@ _Welcome to the SimpleAlias wiki! This wiki's content always refers to the **new
 ### [Creating an Alias](https://github.com/DarkBlade12/SimpleAlias/wiki/Creating-an-Alias)
 
 ### [Commands & Permissions](https://github.com/DarkBlade12/SimpleAlias/wiki/Commands-&-Permissions)
+
+### [Dynamic Arguments](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Arguments)
+
+### [Settings](https://github.com/DarkBlade12/SimpleAlias/wiki/Settings)
