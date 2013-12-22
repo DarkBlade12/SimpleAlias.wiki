@@ -109,5 +109,5 @@ Args:
 
 ***
 
-## Next - 
-## Previous - 
+### Next - 
+### Previous - [Dynamic Arguments](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Arguments)
