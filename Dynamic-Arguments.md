@@ -13,7 +13,7 @@
 * `<sender_name>` = Name of the sender.
 
 ## ❯❯ Exceptions
-All of the above arguments will work with **Single** and **Multiple** aliases but 
+All of the above arguments will work with **Single** and **Multiple** aliases. REMEMBER: `<args>` and `<args:NUMBER>` will **NOT** work with a text alias!
 
 ***
 
