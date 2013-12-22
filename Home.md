@@ -7,5 +7,6 @@ _Welcome to the SimpleAlias wiki! This wiki's content always refers to the **new
 ### [Commands & Permissions](https://github.com/DarkBlade12/SimpleAlias/wiki/Commands-&-Permissions)
 ### [Dynamic Arguments](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Arguments)
 ### [Settings](https://github.com/DarkBlade12/SimpleAlias/wiki/Settings)
+### [FAQ](https://github.com/DarkBlade12/SimpleAlias/wiki/FAQ)
 
 ***
