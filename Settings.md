@@ -75,35 +75,35 @@ Groups you want to permit to use the alias.
 ### Command:
 Abbreviation name: `cmd`
 
-Args: Command
+Args: Command (Set on alias creation)
 
-(desc)
+The command that is run when the alias is used.
 
-### Description:
-Abbreviation name:
+### Disable Command:
+Abbreviation name: `dcmd`
 
-Args:
+Args: `True` or `False` (`False` by default)
 
-(desc)
+Weather the command is enabled or disabled.
 
-### Description:
-Abbreviation name:
+### Disable Message:
+Abbreviation name: `dmsg`
 
-Args:
+Args: Disabled Message (Default unknown command message by default)
 
-(desc)
+What is show to a player when they try and use a disabled alias.
 
-### Description:
-Abbreviation name:
+### Commands:
+Abbreviation name: `cmds`
 
-Args:
+Args: <command1#command2...> (Set on alias creation)
 
-(desc)
+The commands a multiple alias uses. This only works on multiple alias.
 
-### Description:
-Abbreviation name:
+### Lines:
+Abbreviation name: `lns`
 
-Args:
+Args: <line1#line2...> (Set on alias creation)
 
 (desc)
 
