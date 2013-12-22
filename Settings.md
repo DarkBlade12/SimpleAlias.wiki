@@ -6,3 +6,55 @@ You would replace the `<setting>` part of `/sa setting <name> <setting> <args>` 
 Abbreviation name:
 
 Args:
+
+><
+
+### Description:
+Abbreviation name:
+
+Args:
+
+><
+
+### Description:
+Abbreviation name:
+
+Args:
+
+><
+
+### Description:
+Abbreviation name:
+
+Args:
+
+><
+
+### Description:
+Abbreviation name:
+
+Args:
+
+><
+
+### Description:
+Abbreviation name:
+
+Args:
+
+><
+
+### Description:
+Abbreviation name:
+
+Args:
+
+><
+### Description:
+Abbreviation name:
+
+Args:
+
+><
+
+
