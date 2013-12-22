@@ -5,107 +5,107 @@ You would replace the `<setting>` part of `/sa setting <name> <setting> <args>` 
 ### Description:
 Abbreviation name: `desc`
 
-Args: Description of the alias (Unset by default)
+`<args>` = Description of the alias (Unset by default)
 
-Changes the description of the command.
+Changes the description of the alias which is displayed when you type `/sa details <name>`.
 
 ### Executor:
 Abbreviation name: `exec`
 
-Args: `Sender` or `Console` (`Sender` by default)
+`<args>` = `Sender` or `Console` (`Sender` by default)
 
-Changes weather the command is sent from console or as Sender.
+Determines whether the command is always sent from console or from the executor itself.
 
 ### Executable as Console:
 Abbreviation name: `exac`
 
-Args: `True` or `False` (`False` by default)
+`<args>` = `true` or `false` (`false` by default)
 
-Changes weather the alias can be run from the console.
+Determines whether the alias can be run from console.
 
 ### Message:
 Abbreviation name: `msg`
 
-Args: Message (Unset by default)
+`<args>` = Message (Unset by default)
 
-This is shown to the Sender when the alias is used (Perhaps to tell them an action is complete)
+This message will be sent to the Sender after the alias is executed (Perhaps to tell them an action is complete)
 
 ### Cooldown Enabled:
 Abbreviation name: `cdwne`
 
-Args: `True` or `False` (`False` by default)
+`<args>` = `true` or `false` (`false` by default)
 
-Changes weather the alias has a cool down.
+Determines whether the cooldown of the alias is enabled.
 
 ### Cooldown:
 Abbreviation name: `cdwn`
 
-Args: Cooldown to be in seconds (Unset by default)
+`<args>` = Cooldown time in seconds (Unset by default)
 
-How long the delay before you can use the alias again.
+This is the delay before you can use the alias again. (You can bypass the cooldown with the permission `SimpleAlias.bypass.cooldown`)
 
 ### Permission Enabled:
 Abbreviation name: `perme`
 
-Args: `True` or `False` (`True` by default)
+`<args>` = `true` or `false` (`true` by default)
 
-Changes weather a player is required to have a permission node to use the alias.
+Changes whether a player is required to have a permission node to use the alias.
 
 ### Permission:
 Abbreviation name: `perm`
 
-Args: Permission node (`SimpleAlias.alias.<name>` by default)
+`<args>` = Permission node (`SimpleAlias.alias.<name>` by default)
 
-Sets the permission node that is required for the user to use the alias.
+Sets the permission node that is required for a player to use the alias.
 
 ### Permitted Groups Enabled:
 Abbreviation name: `pgre`
 
-Args: `True` or `False` (`False` by default)
+`<args>` = `true` or `false` (`false` by default)
 
-Changes if the player is required to be in a certain group to use alias.
+Determines whether the permitted groups setting is enabled. (If this and the permission setting is enabled the plugin will allow the usage of the alias if a player has the permission or is in one of the permitted groups)
 
 ### Permitted Groups:
 Abbreviation name: `pgr`
 
-Args: Group (Unset by default)
+`<args>` = Group names, which have to be seperated with a space (Unset by default)
 
 Groups you want to permit to use the alias.
 
 ### Command:
 Abbreviation name: `cmd`
 
-Args: Command (Set on alias creation)
+`<args>` = Command (Set on alias creation)
 
-The command that is run when the alias is used.
+The command that is run when the alias is executed.
 
 ### Disable Command:
 Abbreviation name: `dcmd`
 
-Args: `True` or `False` (`False` by default)
+`<args>` = `true` or `false` (`false` by default)
 
-Weather the command is enabled or disabled.
+Determines whether the original command is disabled.
 
 ### Disable Message:
 Abbreviation name: `dmsg`
 
-Args: Disabled Message (Default unknown command message by default)
+`<args>` = Disable Message (Default unknown command message by default)
 
-What is show to a player when they try and use a disabled alias.
+Message that is sent to a player if he tries to use a disabled command.
 
 ### Commands:
 Abbreviation name: `cmds`
 
-Args: <command1#command2...> (Set on alias creation)
+`<args>` = <command1#command2...> (Set on alias creation)
 
-The commands a multiple alias uses. This only works on multiple alias.
+The commands a multiple alias uses. (**Only works for multiple type aliases**)
 
 ### Lines:
 Abbreviation name: `lns`
 
-Args: <line1#line2...> (Set on alias creation)
+`<args>` = <line1#line2...> (Set on alias creation)
 
-The lines of a text alias. This only works on a text alias.
+The lines of a text alias. (**Only works for text type aliases**)
 
 ***
 
