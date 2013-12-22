@@ -96,14 +96,14 @@ Message that is sent to a player if he tries to use a disabled command.
 ### Commands:
 Abbreviation name: `cmds`
 
-`<args>` = <command1#command2...> (Set on alias creation)
+`<args>` = `<command1#command2...>` (Set on alias creation)
 
 The commands a multiple alias uses. (**Only works for multiple type aliases**)
 
 ### Lines:
 Abbreviation name: `lns`
 
-`<args>` = <line1#line2...> (Set on alias creation)
+`<args>` = `<line1#line2...>` (Set on alias creation)
 
 The lines of a text alias. (**Only works for text type aliases**)
 
