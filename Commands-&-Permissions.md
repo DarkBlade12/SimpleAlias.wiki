@@ -39,3 +39,7 @@
 `SimpleAlias.details` - Permission to use the `/sa details` command.
 
 `SimpleAlias.reload` - Permission to use the `/sa reload` command.
+
+***
+
+Previous - [Creating an Alias](https://github.com/DarkBlade12/SimpleAlias/wiki/Creating-an-Alias)
