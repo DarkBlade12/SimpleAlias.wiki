@@ -12,7 +12,10 @@
 
 * `<sender_name>` = Name of the sender.
 
+## ❯❯ Exceptions
+All of the above arguments will work with **Single** and **Multiple** aliases but 
+
 ***
 
 ### Next - 
-### Previous - 
+### Previous - [Commands & Permissions](https://github.com/DarkBlade12/SimpleAlias/wiki/Commands-&-Permissions)
