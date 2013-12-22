@@ -2,3 +2,7 @@ _Welcome to the SimpleAlias wiki! This wiki's content always refers to the **new
 
 
 ### [Installing the Plugin](https://github.com/DarkBlade12/SimpleAlias/wiki/Installing-the-Plugin)
+
+### [Creating an Alias](https://github.com/DarkBlade12/SimpleAlias/wiki/Creating-an-Alias)
+
+### [Commands & Permissions](https://github.com/DarkBlade12/SimpleAlias/wiki/Commands-&-Permissions)
