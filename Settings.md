@@ -5,67 +5,65 @@ You would replace the `<setting>` part of `/sa setting <name> <setting> <args>` 
 ### Description:
 Abbreviation name: `desc`
 
-Args: Your own description of the command
+Args: Your own description of the command (Unset by default)
 
 Changes the description of the command.
 
 ### Executor:
 Abbreviation name: `exec`
 
-Args: `Sender` or `Console`
+Args: `Sender` or `Console` (`Sender` by default)
 
 Changes weather the command is sent from console or as Sender.
 
 ### Executable as Console:
 Abbreviation name: `exac`
 
-Args: `True` or `False`
+Args: `True` or `False` (`False` by default)
 
 Changes weather the alias can be run from the console.
 
 ### Message:
 Abbreviation name: `msg`
 
-Args: Your own message
+Args: Your own message (Unset by default)
 
 This is shown to the Sender when the alias is used (Perhaps to tell them an action is complete)
 
 ### Cooldown Enabled:
 Abbreviation name: `cdwne`
 
-Args: `True` or `False`
+Args: `True` or `False` (`False` by default)
 
 Changes weather the alias has a cool down.
 
 ### Cooldown:
 Abbreviation name: `cdwn`
 
-Args: How long you want the cooldown to be in seconds
+Args: How long you want the cooldown to be in seconds (Unset by default)
 
 How long the delay before you can use the alias again.
 
 ### Permission Enabled:
 Abbreviation name: `perme`
 
-Args: `True` or `False`
+Args: `True` or `False` (`True` by default)
 
-Changes weather a player is required to have a permission node to use the alias (`true` by default).
+Changes weather a player is required to have a permission node to use the alias.
 
 ### Permission:
 Abbreviation name: `perm`
 
-Args: Required permission node
+Args: Required permission node (`SimpleAlias.alias.<name>` by default)
 
 Sets the permission node that is required for the user to use the alias.
 
-(desc)
+### Permitted Groups Enabled:
+Abbreviation name: `pgre`
 
-### Description:
-Abbreviation name:
+Args: `True` or `False` (`False` by default)
 
-Args:
-
-(desc)
+Changes if the player is required to be in a certain group to use alias.
 
 ### Description:
 Abbreviation name:
