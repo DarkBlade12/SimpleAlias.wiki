@@ -3,64 +3,60 @@ You would replace the `<setting>` part of `/sa setting <name> <setting> <args>` 
 ## ❯ Settings
 
 ### Description:
-Abbreviation name:
+Abbreviation name: `desc`
 
-Args:
+Args: Your own description of the command
 
-(desc)
+Changes the description of the command.
 
-### Description:
-Abbreviation name:
+### Executor:
+Abbreviation name: `exec`
 
-Args:
+Args: `Sender` or `Console`
 
-(desc)
-### Description:
-Abbreviation name:
+Changes weather the command is sent from console or as Sender.
 
-Args:
+### Executable as Console:
+Abbreviation name: `exac`
 
-(desc)
+Args: `True` or `False`
 
-### Description:
-Abbreviation name:
+Changes weather the alias can be run from the console.
 
-Args:
+### Message:
+Abbreviation name: `msg`
 
-(desc)
+Args: Your own message
 
-### Description:
-Abbreviation name:
+This is shown to the Sender when the alias is used (Perhaps to tell them an action is complete)
 
-Args:
+### Cooldown Enabled:
+Abbreviation name: `cdwne`
 
-(desc)
+Args: `True` or `False`
 
-### Description:
-Abbreviation name:
+Changes weather the alias has a cool down.
 
-Args:
+### Cooldown:
+Abbreviation name: `cdwn`
 
-(desc)
+Args: How long you want the cooldown to be in seconds
 
-### Description:
-Abbreviation name:
+How long the delay before you can use the alias again.
 
-Args:
+### Permission Enabled:
+Abbreviation name: `perme`
 
-(desc)
+Args: `True` or `False`
 
-### Description:
-Abbreviation name:
+Changes weather a player is required to have a permission node to use the alias (`true` by default).
 
-Args:
+### Permission:
+Abbreviation name: `perm`
 
-(desc)
+Args: Required permission node
 
-### Description:
-Abbreviation name:
-
-Args:
+Sets the permission node that is required for the user to use the alias.
 
 (desc)
 
@@ -112,4 +108,3 @@ Abbreviation name:
 Args:
 
 (desc)
-
