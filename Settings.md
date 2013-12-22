@@ -65,7 +65,7 @@ Args: `True` or `False` (`False` by default)
 
 Changes if the player is required to be in a certain group to use alias.
 
-### Description:
+### Permitted Groups:
 Abbreviation name:
 
 Args:
