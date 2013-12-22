@@ -109,5 +109,4 @@ The lines of a text alias. (**Only works for text type aliases**)
 
 ***
 
-### Next - 
 ### Previous - [Dynamic Arguments](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Arguments)
