@@ -105,7 +105,7 @@ Abbreviation name: `lns`
 
 Args: <line1#line2...> (Set on alias creation)
 
-(desc)
+The lines of a text alias. This only works on a text alias.
 
 ***
 
