@@ -1,4 +1,4 @@
-You would replace the `<setting>` part of `/sa setting <name> <setting> <args>` with one of these settings.
+You would replace the `<setting>` part of `/sa setting <name> <setting> <args>` with one of these abbreviations.
 
 ## ❯ Settings
 
