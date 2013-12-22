@@ -2,7 +2,7 @@
 
 * `<args>` = All arguments after the alias
 
-* `<args:NUMBER>` = Argument at a specific position (for example ./sa single s say `<args:1>` -> /s Hey there -> /say Hey)
+* `<args:NUMBER>` = Argument at a specific position (For example `/sa single s say <args:1>` if /s hey there is typed, only hey will be displayed)
 
 * `<world_name>` = Name of the world the sender is in
 
