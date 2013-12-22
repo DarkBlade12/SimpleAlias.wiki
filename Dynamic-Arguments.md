@@ -17,5 +17,5 @@ All of the above arguments will work with **Single** and **Multiple** aliases. R
 
 ***
 
-### Next - 
+### Next - [Settings](https://github.com/DarkBlade12/SimpleAlias/wiki/Settings)
 ### Previous - [Commands & Permissions](https://github.com/DarkBlade12/SimpleAlias/wiki/Commands-&-Permissions)
