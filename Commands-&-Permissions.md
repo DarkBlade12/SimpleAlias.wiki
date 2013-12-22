@@ -42,4 +42,4 @@
 
 ***
 
-Previous - [Creating an Alias](https://github.com/DarkBlade12/SimpleAlias/wiki/Creating-an-Alias)
+### Previous - [Creating an Alias](https://github.com/DarkBlade12/SimpleAlias/wiki/Creating-an-Alias)
