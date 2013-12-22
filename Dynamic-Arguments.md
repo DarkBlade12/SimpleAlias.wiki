@@ -2,7 +2,7 @@
 
 * `<args>` = All arguments after the alias
 
-* `<args:NUMBER>` = Argument at a specific position (for example ./sa single s say <args:1> -> /s Hey there -> /say Hey)
+* `<args:NUMBER>` = Argument at a specific position (for example ./sa single s say `<args:1>` -> /s Hey there -> /say Hey)
 
 * `<world_name>` = Name of the world the sender is in
 
@@ -10,6 +10,6 @@
 
 * `<balance>` = Money balance of the sender (requires [Vault](http://dev.bukkit.org/bukkit-plugins/vault/) to work)
 
-* `<faction>` = Name of the faction of the sender (requires [Factions](http://dev.bukkit.org/bukkit-plugins/factions/) to work)
+* `<faction>` = Name of the faction the sender is in (requires [Factions](http://dev.bukkit.org/bukkit-plugins/factions/) to work)
 
 * `<sender_name>` = Name of the sender
