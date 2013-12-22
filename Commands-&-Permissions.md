@@ -24,18 +24,18 @@
 
 `SimpleAlias.create.single` - Permission to use the `/sa single` command.
 
-'SimpleAlias.create.multiple' - Permission to use the '/sa multiple' command.
+`SimpleAlias.create.multiple` - Permission to use the `/sa multiple` command.
 
-'SimpleAlias.create.text' - Permission to use the '/sa text' command.
+`SimpleAlias.create.text` - Permission to use the `/sa text` command.
 
-'SimpleAlias.delete' - Permission to use the '/sa delete' command.
+`SimpleAlias.delete` - Permission to use the `/sa delete` command.
 
-'SimpleAlias.rename' - Permission to use the '/sa rename' command.
+`SimpleAlias.rename` - Permission to use the `/sa rename` command.
 
-'SimpleAlias.setting' - Permission to use the '/sa setting' command.
+`SimpleAlias.setting` - Permission to use the `/sa setting` command.
 
-'SimpleAlias.aliases' - Permission to use the '/sa aliases' command.
+`SimpleAlias.aliases` - Permission to use the `/sa aliases` command.
 
-'SimpleAlias.details' - Permission to use the '/sa details' command.
+`SimpleAlias.details` - Permission to use the `/sa details` command.
 
-'SimpleAlias.reload' - Permission to use the '/sa reload' command.
+`SimpleAlias.reload` - Permission to use the `/sa reload` command.
