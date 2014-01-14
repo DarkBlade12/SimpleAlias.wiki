@@ -40,6 +40,8 @@
 
 `SimpleAlias.reload` - Permission to use the `/sa reload` command.
 
+`SimpleAlias.alias.<name>` - Permission to use an aliases which require a permission.
+
 `SimpleAlias.alias.*` - Permission to use all aliases which require a permission.
 
 `SimpleAlias.bypass.cooldown` - Permission to bypass cooldowns of aliases.
