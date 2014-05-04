@@ -1,3 +1,5 @@
+# Not compatible with 1.6.0
+
 _Welcome to the SimpleAlias wiki! This wiki's content always refers to the version stated on this page. (Current version: **1.5.0** - Will be updated to **1.6.0** soon!) Click one of the following titles to get to a wiki page._
 
 ***
