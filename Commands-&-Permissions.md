@@ -1,4 +1,4 @@
-## ❯ Commands
+### ❯ Commands
 
 * `/alias create <name>` - Creates a new alias with default settings. (Copies template)
 
@@ -32,7 +32,7 @@
 
 * `/alias help [page]` - Shows the help pages.
 
-## ❯ Permissions
+### ❯ Permissions
 
 * `SimpleAlias.create` - Permission to use the `/alias create` command.
 
