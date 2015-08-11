@@ -39,6 +39,20 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Effect:** Determines whether the usage check is enabled.
 
+### ❯ `General_Settings.Usage_Check.Min_Params`
+**Default abbreviation name:** `uscminp`
+
+**Accepted value:** Any number from **0** to **infinity** (**Integer**)
+
+**Effect:** Determines the minimum amount of parameters for the alias to execute.
+
+### ❯ `General_Settings.Usage_Check.Max_Params`
+**Default abbreviation name:** `uscmaxp`
+
+**Accepted value:** Any number from **0** to **infinity** (**Integer**)
+
+**Effect:** Determines the maximum amount of parameters for the alias to execute.
+
 ***
 
 ### Next - [FAQ](https://github.com/DarkBlade12/SimpleAlias/wiki/FAQ)
