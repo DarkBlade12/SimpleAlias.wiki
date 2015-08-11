@@ -34,7 +34,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Default abbreviation name:** `exor`
 
-**Accepted value:** Valid action names seperated with `, ` (**String**)
+**Accepted value:** Valid action names seperated with `,`` ` (**String**)
 
 **Effect:** Determines the order of actions which will be executed.
 
