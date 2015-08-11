@@ -19,7 +19,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 ### ❯ `General_Settings.Enabled_Worlds`
 **Default abbreviation name:** `enwo`
 
-**Accepted value:** Valid world names seperated with `, ` (**String**)
+**Accepted value:** Valid world names seperated with `,`` ` (**String**)
 
 **Effect:** Determines the worlds in which the alias is enabled.
 
@@ -37,7 +37,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Accepted value:** `true` or `false` (**Boolean**)
 
-**Effect:** Determines whether the usage check is enabled.
+**Effect:** Determines whether the usage check for an alias is enabled.
 
 ### ❯ `General_Settings.Usage_Check.Min_Params`
 **Default abbreviation name:** `uscminp`
@@ -77,7 +77,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 ### ❯ `General_Settings.Permission.Groups`
 **Default abbreviation name:** `permgr`
 
-**Accepted value:** Valid group names seperated with `,  ` (**String**)
+**Accepted value:** Valid group names seperated with `,`` ` (**String**)
 
 **Effect:** Determines the permission groups of an alias.
 
@@ -87,6 +87,41 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 **Accepted value:** Message for the sender (**String**)
 
 **Effect:** Determines the message which is displayed when the sender has no permission.
+
+### ❯ `General_Settings.Delay.Enabled`
+**Default abbreviation name:** `delen`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the delay for an alias is enabled.
+
+### ❯ `General_Settings.Delay.Cancel_On_Move`
+**Default abbreviation name:** `delcom`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the alias execution is cancelled when the sender moves.
+
+### ❯ `General_Settings.Delay.Duration`
+**Default abbreviation name:** `deldur`
+
+**Accepted value:** Any number from **1** to **infinity** (**Integer**)
+
+**Effect:** Determines the delay duration.
+
+### ❯ `General_Settings.Delay.Message`
+**Default abbreviation name:** `delme`
+
+**Accepted value:** Message for the sender (**String**)
+
+**Effect:** Determines the message which is displayed after alias execution when the delay is enabled.
+
+### ❯ `General_Settings.Delay.Cancel_Message`
+**Default abbreviation name:** `delcme`
+
+**Accepted value:** Message for the sender (**String**)
+
+**Effect:** Determines the message which is displayed when the alias execution is cancelled.
 
 ***
 
