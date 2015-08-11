@@ -77,7 +77,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 ### ❯ `General_Settings.Permission.Groups`
 **Default abbreviation name:** `permgr`
 
-**Accepted value:** Valid group names seperated with `,`` ` (**String**)
+**Accepted value:** Valid group names seperated with `,  ` (**String**)
 
 **Effect:** Determines the permission groups of an alias.
 
