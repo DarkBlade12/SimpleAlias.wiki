@@ -44,7 +44,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Default abbreviation name:** `enpa`
 
-**Accepted value:** Parameter matchers (`<PARAM@INDEX>` seperated with `,`` ` (**String**)
+**Accepted value:** Parameter matchers `<PARAM@INDEX>` seperated with `,`` ` (**String**)
 
 **Effect:** Determines the list of parameters which have to match in order to enable the action.
 
@@ -65,6 +65,65 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 **Accepted value:** `true` or `false` (**Boolean**)
 
 **Effect:** Determines whether the color codes in the parameters will be translated for the action.
+
+***
+
+### ❯ `Command`
+**Name:** `Command`
+
+**Default abbreviation name:** `comm`
+
+**Accepted value:** Command (**String**)
+
+**Effect:** Determines the command of the action.
+
+**Note:** This setting is only available for actions of the type `COMMAND`
+
+### ❯ `Executor`
+**Name:** `Executor`
+
+**Default abbreviation name:** `exec`
+
+**Accepted value:** `SENDER` or `CONSOLE` (**Executor**)
+
+**Effect:** Determines the command executor of the action.
+
+**Note:** This setting is only available for actions of the type `COMMAND`
+
+### ❯ `Grant_Permission`
+**Name:** `Grant_Permission` or `GrantPermission`
+
+**Default abbreviation name:** `gperm`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the sender gets the permission for the command granted.
+
+**Note:** This setting is only available for actions of the type `COMMAND`
+
+***
+
+### ❯ `Text`
+**Name:** `Text`
+
+**Default abbreviation name:** `txt`
+
+**Accepted value:** Single message or multiple lines (**String** or **List<String>**)
+
+**Effect:** Determines the text of the action.
+
+**Note:** This setting is only available for actions of the type `MESSAGE`
+
+### ❯ `Broadcast`
+**Name:** `Broadcast`
+
+**Default abbreviation name:** `bcast`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the message is broadcasted.
+
+**Note:** This setting is only available for actions of the type `MESSAGE`
 
 ***
 
