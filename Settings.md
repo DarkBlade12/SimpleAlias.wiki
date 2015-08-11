@@ -110,4 +110,4 @@ The lines of a text alias. (**Only works for text type aliases**)
 ***
 
 ### Next - [FAQ](https://github.com/DarkBlade12/SimpleAlias/wiki/FAQ)
-### Previous - [Dynamic Arguments](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Arguments)
+### Previous - [Dynamic Variables](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Variables)
