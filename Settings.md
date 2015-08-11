@@ -60,6 +60,34 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Effect:** Determines the message which is displayed when the usage check conditions are not met.
 
+### ❯ `General_Settings.Permission.Enabled`
+**Default abbreviation name:** `permen`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the permission for an alias is enabled.
+
+### ❯ `General_Settings.Permission.Node`
+**Default abbreviation name:** `permno`
+
+**Accepted value:** Permission node (**String**)
+
+**Effect:** Determines the permission node of an alias.
+
+### ❯ `General_Settings.Permission.Groups`
+**Default abbreviation name:** `permgr`
+
+**Accepted value:** Valid group names seperated with `, ` (**String**)
+
+**Effect:** Determines the permission groups of an alias.
+
+### ❯ `General_Settings.Permission.Message`
+**Default abbreviation name:** `permme`
+
+**Accepted value:** Message for the sender (**String**)
+
+**Effect:** Determines the message which is displayed when the sender has no permission.
+
 ***
 
 ### Next - [FAQ](https://github.com/DarkBlade12/SimpleAlias/wiki/FAQ)
