@@ -1,3 +1,7 @@
+Dynamic variables are specific keywords, which will be replaced with their respecting value upon alias execution.
+
+***
+
 * `<params>` = All parameters after the alias.
 
 * `<params@INDEX>` = A parameter at a specific position (For example `/alias single s say <params@0>` if `/s Simple Alias` is typed, only `Simple` will be displayed).
