@@ -53,6 +53,13 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Effect:** Determines the maximum amount of parameters for the alias to execute.
 
+### ❯ `General_Settings.Usage_Check.Message`
+**Default abbreviation name:** `uscme`
+
+**Accepted value:** Message for the sender (**String**)
+
+**Effect:** Determines the message which is displayed when the usage check conditions are not met.
+
 ***
 
 ### Next - [FAQ](https://github.com/DarkBlade12/SimpleAlias/wiki/FAQ)
