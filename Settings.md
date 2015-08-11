@@ -42,14 +42,14 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 ### ❯ `General_Settings.Usage_Check.Min_Params`
 **Default abbreviation name:** `uscminp`
 
-**Accepted value:** Any number from **0** to **infinity** (**Integer**)
+**Accepted value:** Any number higher than **-1** (**Integer**)
 
 **Effect:** Determines the minimum amount of parameters for the alias to execute.
 
 ### ❯ `General_Settings.Usage_Check.Max_Params`
 **Default abbreviation name:** `uscmaxp`
 
-**Accepted value:** Any number from **0** to **infinity** (**Integer**)
+**Accepted value:** Any number higher than **-1** (**Integer**)
 
 **Effect:** Determines the maximum amount of parameters for the alias to execute.
 
@@ -109,7 +109,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 ### ❯ `General_Settings.Delay.Duration`
 **Default abbreviation name:** `deldur`
 
-**Accepted value:** Any number from **1** to **infinity** (**Integer**)
+**Accepted value:** Any number higher than **0** (**Integer**)
 
 **Effect:** Determines the delay duration.
 
@@ -126,6 +126,30 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 **Accepted value:** Message for the sender (**String**)
 
 **Effect:** Determines the message which is displayed when the alias execution is cancelled.
+
+***
+
+### ❯ `General_Settings.Cooldown.Enabled`
+**Default abbreviation name:** `coolen`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the cooldown for an alias is enabled.
+
+
+### ❯ `General_Settings.Cooldown.Duration`
+**Default abbreviation name:** `cooldur`
+
+**Accepted value:** Any number higher than **0** (**Integer**)
+
+**Effect:** Determines the cooldown duration.
+
+### ❯ `General_Settings.Cooldown.Message`
+**Default abbreviation name:** `coolme`
+
+**Accepted value:** Message for the sender (**String**)
+
+**Effect:** Determines the message which is displayed when the alias is still on cooldown.
 
 ***
 
