@@ -1,4 +1,4 @@
-Dynamic variables are specific keywords, which will be replaced with their respecting value upon alias execution.
+Dynamic variables are specific keywords, which will be replaced with their represented value upon alias execution.
 
 ***
 
