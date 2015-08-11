@@ -1,7 +1,7 @@
 There are four ways of creating an alias.
 
 ## ❯ `/alias create <name>`
-This command creates a new alias with default settings, which are taken from the **template.yml**. After creating an alias with this command, head over to your **plugins/SimpleAlias/aliases** directory and customise the file named **<alias_name>.yml**.
+This command creates a new alias with default settings, which are taken from the **template.yml**. After creating an alias with this command, head over to your **plugins/SimpleAlias/aliases** directory and customise the file named `<alias_name>.yml`.
 
 ## ❯ `/alias single <name> <command>`
 This command creates an alias for a **single** command. It actually uses the default settings from the **template.yml**, but only adds an action which executes your command and adds it to the **Excecution_Order**. For example if you wanted to create an alias of `/clearinventory` called **ci**, you would type `/alias single ci clearinventory`. Typing `/ci` would execute the command `/clearinventory`.
