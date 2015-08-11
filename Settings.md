@@ -175,5 +175,21 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 ***
 
+### ❯ `General_Settings.Logging.Enabled`
+**Default abbreviation name:** `logen`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the logging of an alias is enabled.
+
+### ❯ `General_Settings.Logging.Message`
+**Default abbreviation name:** `costme`
+
+**Accepted value:** Message for the console (**String**)
+
+**Effect:** Determines the message which is displayed in the console when an alias is executed.
+
+***
+
 ### Next - [FAQ](https://github.com/DarkBlade12/SimpleAlias/wiki/FAQ)
 ### Previous - [Dynamic Variables](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Variables)
