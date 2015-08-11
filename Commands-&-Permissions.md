@@ -74,9 +74,7 @@
 
 * `SimpleAlias.bypass.cost` - Permission to bypass costs of aliases.
 
-* `SimpleAlias.bypass.*` - Permission to bypass world restrictions, delays, cooldowns and costs of aliases.
-
-* `SimpleAlias.bypass.cooldown` - Permission to bypass cooldowns of aliases.
+* `SimpleAlias.bypass.*` - Permission which inherits **all SimpleAlias bypass permissions**.
 
 * `SimpleAlias.*` - Permission which inherits **all SimpleAlias permissions**.
 
