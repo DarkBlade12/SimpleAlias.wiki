@@ -3,4 +3,4 @@ We will be adding any frequently asked questioned here. Please read below before
 ***
 
 ### Next - [Help](https://github.com/DarkBlade12/SimpleAlias/wiki/Help)
-### Previous - [Settings](https://github.com/DarkBlade12/SimpleAlias/wiki/Settings)
+### Previous - [Action Settings](https://github.com/DarkBlade12/SimpleAlias/wiki/Action-Settings)
