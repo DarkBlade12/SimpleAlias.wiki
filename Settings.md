@@ -241,5 +241,5 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 ***
 
-### Next - [FAQ](https://github.com/DarkBlade12/SimpleAlias/wiki/FAQ)
+### Next - [Action Settings](https://github.com/DarkBlade12/SimpleAlias/wiki/Action-Settings)
 ### Previous - [Dynamic Variables](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Variables)
