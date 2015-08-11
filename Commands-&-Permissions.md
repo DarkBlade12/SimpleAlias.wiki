@@ -80,5 +80,5 @@
 
 ***
 
-### Next - [Dynamic Arguments](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Arguments)
+### Next - [Dynamic Variables](https://github.com/DarkBlade12/SimpleAlias/wiki/Dynamic-Variables)
 ### Previous - [Creating an Alias](https://github.com/DarkBlade12/SimpleAlias/wiki/Creating-an-Alias)
