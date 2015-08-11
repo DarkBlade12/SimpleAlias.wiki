@@ -136,7 +136,6 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Effect:** Determines whether the cooldown for an alias is enabled.
 
-
 ### ❯ `General_Settings.Cooldown.Duration`
 **Default abbreviation name:** `cooldur`
 
@@ -150,6 +149,29 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 **Accepted value:** Message for the sender (**String**)
 
 **Effect:** Determines the message which is displayed when the alias is still on cooldown.
+
+***
+
+### ❯ `General_Settings.Cost.Enabled`
+**Default abbreviation name:** `costen`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the cost for an alias is enabled.
+
+### ❯ `General_Settings.Cost.Amount`
+**Default abbreviation name:** `costam`
+
+**Accepted value:** Any point number higher than **0** (**Double**)
+
+**Effect:** Determines the cost amount.
+
+### ❯ `General_Settings.Cost.Message`
+**Default abbreviation name:** `costme`
+
+**Accepted value:** Message for the sender (**String**)
+
+**Effect:** Determines the message which is displayed when the sender does not have enough money.
 
 ***
 
