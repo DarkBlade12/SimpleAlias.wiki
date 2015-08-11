@@ -23,7 +23,6 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Effect:** Determines the worlds in which the alias is enabled.
 
-
 ### ❯ `General_Settings.Execution_Order`
 **Default abbreviation name:** `exor`
 
@@ -31,6 +30,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Effect:** Determines the order of actions which will be executed.
 
+***
 
 ### ❯ `General_Settings.Usage_Check.Enabled`
 **Default abbreviation name:** `uscen`
@@ -60,6 +60,8 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Effect:** Determines the message which is displayed when the usage check conditions are not met.
 
+***
+
 ### ❯ `General_Settings.Permission.Enabled`
 **Default abbreviation name:** `permen`
 
@@ -87,6 +89,8 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 **Accepted value:** Message for the sender (**String**)
 
 **Effect:** Determines the message which is displayed when the sender has no permission.
+
+***
 
 ### ❯ `General_Settings.Delay.Enabled`
 **Default abbreviation name:** `delen`
