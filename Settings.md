@@ -5,7 +5,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 ### ❯ `General_Settings.Description`
 **Default abbreviation name:** `desc`
 
-**Value** - Description of the alias (**String**)
+**Value:** Description of the alias (**String**)
 
 Changes the description of the alias which is displayed when you type `/alias details <name>` or `/? <name>`.
 ***
