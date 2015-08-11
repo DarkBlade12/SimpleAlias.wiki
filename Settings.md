@@ -16,6 +16,29 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 
 **Effect:** Determines whether the alias can be executed as console.
 
+### ❯ `General_Settings.Enabled_Worlds`
+**Default abbreviation name:** `enwo`
+
+**Accepted value:** Valid world names seperated with `, ` (**String**)
+
+**Effect:** Determines the worlds in which the alias is enabled.
+
+
+### ❯ `General_Settings.Execution_Order`
+**Default abbreviation name:** `exor`
+
+**Accepted value:** Valid action names seperated with `, ` (**String**)
+
+**Effect:** Determines the order of actions which will be executed.
+
+
+### ❯ `General_Settings.Usage_Check.Enabled`
+**Default abbreviation name:** `uscen`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the usage check is enabled.
+
 ***
 
 ### Next - [FAQ](https://github.com/DarkBlade12/SimpleAlias/wiki/FAQ)
