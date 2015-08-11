@@ -5,9 +5,17 @@ The name/path of a setting can be used for the paramter `<setting>` of the `/ali
 ### ❯ `General_Settings.Description`
 **Default abbreviation name:** `desc`
 
-**Value:** Description of the alias (**String**)
+**Accepted value:** Description of the alias (**String**)
 
-Changes the description of the alias which is displayed when you type `/alias details <name>` or `/? <name>`.
+**Effect:** Changes the description of the alias which is displayed when you type `/alias details <name>` or `/? <name>`.
+
+### ❯ `General_Settings.Executable_As_Console`
+**Default abbreviation name:** `exac`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the alias can be executed as console.
+
 ***
 
 ### Next - [FAQ](https://github.com/DarkBlade12/SimpleAlias/wiki/FAQ)
