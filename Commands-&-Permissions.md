@@ -36,7 +36,7 @@
 * `SimpleAlias.reload` - Permission to use the `/alias reload` command.
 * `SimpleAlias.use.*` - Permission to use all aliases which require a permission.
 * `SimpleAlias.bypass.enabledworlds` - Permission to bypass world restrictions of aliases.
-* `SimpleAlias.bypass.delays` - Permission to bypass delays of aliases.
+* `SimpleAlias.bypass.delay` - Permission to bypass delays of aliases.
 * `SimpleAlias.bypass.cooldown` - Permission to bypass cooldowns of aliases.
 * `SimpleAlias.bypass.cost` - Permission to bypass costs of aliases.
 * `SimpleAlias.bypass.*` - Permission which inherits **all SimpleAlias bypass permissions**.
