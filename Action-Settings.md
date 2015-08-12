@@ -5,12 +5,10 @@ The name/path of a setting can be used for the paramter `<setting>` of the comma
 ***
 
 ### ❯ `Type`
+
 **Name:** `Type`
-
 **Accepted value:** `COMMAND` or `MESSAGE` (**Type**)
-
 **Effect:** Determines the type of an action.
-
 **Note:** This setting can only be changed manually and not via commands!
 
 ### ❯ `Enabled_Worlds`
