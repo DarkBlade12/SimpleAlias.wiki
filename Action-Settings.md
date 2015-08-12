@@ -1,4 +1,6 @@
-The name/path of a setting can be used for the paramter `<setting>` of the `/alias setaction <name> <action> <setting> <value>` or `/alias addaction <name> <action> <setting> <value>` command.
+The name/path of a setting can be used for the paramter `<setting>` of the commands:
+* `/alias setaction <name> <action> <setting> <value>`
+* `/alias addaction <name> <action> <setting> <value>`
 
 ***
 
