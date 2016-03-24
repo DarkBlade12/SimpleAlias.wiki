@@ -12,3 +12,5 @@ _Welcome to the SimpleAlias wiki! This wiki's content always refers to the versi
 ### [Help](https://github.com/DarkBlade12/SimpleAlias/wiki/Help)
 
 ***
+
+Francais? https://nefald.fr/wiki/SimpleAlias
