@@ -1,6 +1,5 @@
-The name/path of a setting can be used for the paramter `<setting>` of the commands:
-* `/alias setaction <name> <action> <setting> <value>`
-* `/alias addaction <name> <action> <setting> <value>`
+The name/path of a setting can be used for the parameter `<setting>` of the command:
+* `/alias modifyaction <name> <action_name> <setting> <set|add> <value>`
 
 ***
 
@@ -16,7 +15,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the comma
 ### ❯ `Enabled_Worlds`
 **Name:** `Enabled_Worlds` or `EnabledWorlds`
 
-**Default abbreviation name:** `enwo`
+**Default abbreviation name:** `enwrlds`
 
 **Accepted value:** Valid world names seperated with `,`` ` (**String**)
 
@@ -25,7 +24,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the comma
 ### ❯ `Enabled_Permission_Nodes`
 **Name:** `Enabled_Permission_Nodes` or `EnabledPermissionNodes`
 
-**Default abbreviation name:** `enpermno`
+**Default abbreviation name:** `enperms`
 
 **Accepted value:** Permission nodes seperated with `,`` ` (**String**)
 
@@ -34,7 +33,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the comma
 ### ❯ `Enabled_Permission_Groups`
 **Name:** `Enabled_Permission_Groups` or `EnabledPermissionGroups`
 
-**Default abbreviation name:** `enpermgr`
+**Default abbreviation name:** `engrps`
 
 **Accepted value:** Valid group names seperated with `,`` ` (**String**)
 
@@ -44,7 +43,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the comma
 ### ❯ `Enabled_Params`
 **Name:** `Enabled_Params` or `EnabledParams`
 
-**Default abbreviation name:** `enpa`
+**Default abbreviation name:** `enpar`
 
 **Accepted value:** Parameter matchers `<PARAM@INDEX>` seperated with `,`` ` (**String**)
 
@@ -62,7 +61,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the comma
 ### ❯ `Translate_Color_Codes`
 **Name:** `Translate_Color_Codes` or `TranslateColorCodes`
 
-**Default abbreviation name:** `trcc`
+**Default abbreviation name:** `color`
 
 **Accepted value:** `true` or `false` (**Boolean**)
 
@@ -73,7 +72,7 @@ The name/path of a setting can be used for the paramter `<setting>` of the comma
 ### ❯ `Command`
 **Name:** `Command`
 
-**Default abbreviation name:** `comm`
+**Default abbreviation name:** `cmd`
 
 **Accepted value:** Command (**String**)
 
@@ -103,23 +102,32 @@ The name/path of a setting can be used for the paramter `<setting>` of the comma
 
 **Note:** This setting is only available for actions of the type `COMMAND`
 
+### ❯ `Silent`
+**Name:** `Silent`
+
+**Accepted value:** `true` or `false` (**Boolean**)
+
+**Effect:** Determines whether the regular output of the command is suppressed. (No command messages are sent to the sender of the alias)
+
+**Note:** This setting is only available for actions of the type `COMMAND`
+
 ***
 
-### ❯ `Text`
-**Name:** `Text`
+### ❯ `Message`
+**Name:** `Message`
 
-**Default abbreviation name:** `txt`
+**Default abbreviation name:** `msg`
 
 **Accepted value:** Single message or multiple lines (**String** or **List<String>**)
 
-**Effect:** Determines the text of the action.
+**Effect:** Determines the message of the action.
 
 **Note:** This setting is only available for actions of the type `MESSAGE`
 
 ### ❯ `Broadcast`
 **Name:** `Broadcast`
 
-**Default abbreviation name:** `bcast`
+**Default abbreviation name:** `bc`
 
 **Accepted value:** `true` or `false` (**Boolean**)
 
