@@ -31,9 +31,9 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Enabled_Worlds`
 **Name:** `Enabled_Worlds` or `EnabledWorlds`
 
-**Default abbreviation name:** `enwo`
+**Default abbreviation name:** `enwrlds`
 
-**Accepted value:** Valid world names seperated with `,`` ` (**String**)
+**Accepted value:** Valid world names seperated with `,` (**String**)
 
 **Effect:** Determines the worlds in which the alias is enabled.
 
@@ -47,9 +47,9 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Execution_Order`
 **Name:** `Execution_Order` or `ExecutionOrder`
 
-**Default abbreviation name:** `exor`
+**Default abbreviation name:** `exorder`
 
-**Accepted value:** Valid action names seperated with `,`` ` (**String**)
+**Accepted value:** Valid action names seperated with `,` (**String**)
 
 **Effect:** Determines the order of actions which will be executed.
 
@@ -85,7 +85,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Usage_Check.Message`
 **Name:** `Usage_Check_Message` or `UsageCheckMessage`
 
-**Default abbreviation name:** `uscme`
+**Default abbreviation name:** `uscmsg`
 
 **Accepted value:** Message for the sender (**String**)
 
@@ -114,7 +114,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Permission.Groups`
 **Name:** `Permission_Groups` or `PermissionGroups`
 
-**Default abbreviation name:** `permgr`
+**Default abbreviation name:** `permgrps`
 
 **Accepted value:** Valid group names seperated with `,`` ` (**String**)
 
@@ -123,7 +123,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Permission.Message`
 **Name:** `Permission_Message` or `PermissionMessage`
 
-**Default abbreviation name:** `permme`
+**Default abbreviation name:** `permmsg`
 
 **Accepted value:** Message for the sender (**String**)
 
@@ -161,7 +161,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Delay.Message`
 **Name:** `Delay_Message` or `DelayMessage`
 
-**Default abbreviation name:** `delme`
+**Default abbreviation name:** `delmsg`
 
 **Accepted value:** Message for the sender (**String**)
 
@@ -170,7 +170,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Delay.Cancel_Message`
 **Name:** `Delay_Cancel_Message` or `DelayCancelMessage`
 
-**Default abbreviation name:** `delcme`
+**Default abbreviation name:** `delcmsg`
 
 **Accepted value:** Message for the sender (**String**)
 
@@ -181,7 +181,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Cooldown.Enabled`
 **Name:** `Cooldown_Enabled` or `CooldownEnabled`
 
-**Default abbreviation name:** `coolen`
+**Default abbreviation name:** `cden`
 
 **Accepted value:** `true` or `false` (**Boolean**)
 
@@ -190,7 +190,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Cooldown.Duration`
 **Name:** `Cooldown_Duration` or `CooldownDuration`
 
-**Default abbreviation name:** `cooldur`
+**Default abbreviation name:** `cddur`
 
 **Accepted value:** Any number higher than **0** (**Integer**)
 
@@ -199,7 +199,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Cooldown.Message`
 **Name:** `Cooldown_Message` or `CooldownMessage`
 
-**Default abbreviation name:** `coolme`
+**Default abbreviation name:** `cdmsg`
 
 **Accepted value:** Message for the sender (**String**)
 
@@ -228,7 +228,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Cost.Message`
 **Name:** `Cost_Message` or `CostMessage`
 
-**Default abbreviation name:** `costme`
+**Default abbreviation name:** `costmsg`
 
 **Accepted value:** Message for the sender (**String**)
 
@@ -248,7 +248,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 ### ❯ `General_Settings.Logging.Message`
 **Name:** `Logging_Message` or `LoggingMessage`
 
-**Default abbreviation name:** `costme`
+**Default abbreviation name:** `costmsg`
 
 **Accepted value:** Message for the console (**String**)
 
