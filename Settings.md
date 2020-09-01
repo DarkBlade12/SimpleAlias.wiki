@@ -33,7 +33,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 
 **Default abbreviation name:** `enwrlds`
 
-**Accepted value:** Valid world names seperated with `,` (**String**)
+**Accepted value:** Valid world names separated with `,` (**String**)
 
 **Effect:** Determines the worlds in which the alias is enabled.
 
@@ -49,7 +49,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 
 **Default abbreviation name:** `exorder`
 
-**Accepted value:** Valid action names seperated with `,` (**String**)
+**Accepted value:** Valid action names separated with `,` (**String**)
 
 **Effect:** Determines the order of actions which will be executed.
 
@@ -116,7 +116,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 
 **Default abbreviation name:** `permgrps`
 
-**Accepted value:** Valid group names seperated with `,`` ` (**String**)
+**Accepted value:** Valid group names separated with `,`` ` (**String**)
 
 **Effect:** Determines the permission groups of an alias.
 
