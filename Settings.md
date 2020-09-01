@@ -1,6 +1,5 @@
-The name/path of a setting can be used for the paramter `<setting>` of the commands:
-* `/alias set <name> <setting> <value>`
-* `/alias add <name> <setting> <value>`
+The name/path of a setting can be used for the parameter `<setting>` of the command:
+* `/alias modify <name> <setting> <set|add> <value>`
 
 ***
 
