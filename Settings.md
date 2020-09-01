@@ -21,6 +21,13 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 
 **Effect:** Determines whether the alias can be executed as console.
 
+### ❯ `General_Settings.Console_Message`
+**Name:** `Console_Message` or `ConsoleMessage`
+
+**Accepted value:** Message for the sender (**String**)
+
+**Effect:** Determines the message which is displayed when the console tries to run a player only alias (`Executable_As_Console` = **true**).
+
 ### ❯ `General_Settings.Enabled_Worlds`
 **Name:** `Enabled_Worlds` or `EnabledWorlds`
 
@@ -29,6 +36,13 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 **Accepted value:** Valid world names seperated with `,`` ` (**String**)
 
 **Effect:** Determines the worlds in which the alias is enabled.
+
+### ❯ `General_Settings.World_Message`
+**Name:** `World_Message` or `WorldMessage`
+
+**Accepted value:** Message for the sender (**String**)
+
+**Effect:** Determines the message which is displayed when a player tries to execute the alias in a world that is not enabled.
 
 ### ❯ `General_Settings.Execution_Order`
 **Name:** `Execution_Order` or `ExecutionOrder`
