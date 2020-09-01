@@ -10,6 +10,7 @@ Dynamic variables are specific keywords, which will be replaced with their repre
 * `<money_balance>` - Money balance of the sender (requires [Vault](http://dev.bukkit.org/bukkit-plugins/vault/) to work).
 * `<faction_name>` - Name of the faction the sender is in (requires [Factions](http://dev.bukkit.org/bukkit-plugins/factions/) to work).
 * `<sender_name>` - Name of the sender.
+* `<sender_uuid>` - UUID of the sender.
 
 ***
 
