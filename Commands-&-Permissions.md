@@ -6,41 +6,39 @@
 * `/alias message <name> <message>` - Creates a new alias for a message.
 * `/alias remove <name>` - Removes an existing alias.
 * `/alias rename <name> <new_name>` - Renames an existing alias.
-* `/alias set <name> <setting> <value>` - Sets the value of a setting of an alias.
-* `/alias add <name> <setting> <value>` - Adds a value to a setting of an alias.
-* `/alias createaction <name> <action> <type>` - Creates a new action with default settings for an alias.
-* `/alias removeaction <name> <action>` - Removes an existing action from an alias.
-* `/alias setaction <name> <action> <setting> <value>` - Sets the value of an action setting of an alias. 
-* `/alias addaction <name> <action> <setting> <value>` - Adds a value to an action setting of an alias. 
+* `/alias modify <name> <setting> <set|add> <value>` - Modifies the value of a setting of an alias.
+* `/alias createaction <name> <action_name> <type> [value]` - Creates a new action with default settings for an alias.
+* `/alias renameaction <name> <action_name> <new_action_name>` - Renames an action of an alias. 
+* `/alias removeaction <name> <action_name>` - Removes an existing action from an alias.
 * `/alias list` - Shows a list of all available aliases. 
 * `/alias details <name>` - Shows detailed information about an alias. 
-* `/alias reload` - Reloads the whole plugin. 
+* `/alias reload [name]` - Reloads the plugin or a single alias. 
 * `/alias help [page]` - Shows the help pages.
 
 ### ❯ Permissions
 
-* `SimpleAlias.create` - Permission to use the `/alias create` command.
-* `SimpleAlias.create.single` - Permission to use the `/alias single` command.
-* `SimpleAlias.create.multiple` - Permission to use the `/alias multiple` command.
-* `SimpleAlias.create.message` - Permission to use the `/alias message` command.
-* `SimpleAlias.remove` - Permission to use the `/alias remove` command.
-* `SimpleAlias.rename` - Permission to use the `/alias rename` command.
-* `SimpleAlias.set` - Permission to use the `/alias set` command.
-* `SimpleAlias.add` - Permission to use the `/alias add` command.
-* `SimpleAlias.action.create` - Permission to use the `/alias createaction` command.
-* `SimpleAlias.action.remove` - Permission to use the `/alias removeaction` command.
-* `SimpleAlias.action.set` - Permission to use the `/alias setaction` command.
-* `SimpleAlias.action.add` - Permission to use the `/alias addaction` command.
-* `SimpleAlias.list` - Permission to use the `/alias list` command.
-* `SimpleAlias.details` - Permission to use the `/alias details` command.
-* `SimpleAlias.reload` - Permission to use the `/alias reload` command.
-* `SimpleAlias.use.*` - Permission to use all aliases which require a permission.
-* `SimpleAlias.bypass.enabledworlds` - Permission to bypass world restrictions of aliases.
-* `SimpleAlias.bypass.delay` - Permission to bypass delays of aliases.
-* `SimpleAlias.bypass.cooldown` - Permission to bypass cooldowns of aliases.
-* `SimpleAlias.bypass.cost` - Permission to bypass costs of aliases.
-* `SimpleAlias.bypass.*` - Permission which inherits **all SimpleAlias bypass permissions**.
-* `SimpleAlias.*` - Permission which inherits **all SimpleAlias permissions**.
+* `simplealias.command.create` - Permission to use the `/alias create` command.
+* `simplealias.command.single` - Permission to use the `/alias single` command.
+* `simplealias.command.multiple` - Permission to use the `/alias multiple` command.
+* `simplealias.command.message` - Permission to use the `/alias message` command.
+* `simplealias.command.remove` - Permission to use the `/alias remove` command.
+* `simplealias.command.rename` - Permission to use the `/alias rename` command.
+* `simplealias.command.modify` - Permission to use the `/alias modify` command.
+* `simplealias.command.createaction` - Permission to use the `/alias createaction` command.
+* `simplealias.command.removeaction` - Permission to use the `/alias removeaction` command.
+* `simplealias.command.renameaction` - Permission to use the `/alias renameaction` command.
+* `simplealias.command.modifyaction` - Permission to use the `/alias modifyaction` command.
+* `simplealias.command.list` - Permission to use the `/alias list` command.
+* `simplealias.command.details` - Permission to use the `/alias details` command.
+* `simplealias.command.reload` - Permission to use the `/alias reload` command.
+* `simplealias.command.*` - Permission which inherits **all SimpleAlias command permissions**.
+* `simplealias.use.*` - Permission to use all aliases which require a permission.
+* `simplealias.bypass.enabledworlds` - Permission to bypass world restrictions of aliases.
+* `simplealias.bypass.delay` - Permission to bypass delays of aliases.
+* `simplealias.bypass.cooldown` - Permission to bypass cooldowns of aliases.
+* `simplealias.bypass.cost` - Permission to bypass costs of aliases.
+* `simplealias.bypass.*` - Permission which inherits **all SimpleAlias bypass permissions**.
+* `simplealias.*` - Permission which inherits **all SimpleAlias permissions**.
 
 ***
 
