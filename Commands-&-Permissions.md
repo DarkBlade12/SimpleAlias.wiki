@@ -36,14 +36,14 @@
 | `simplealias.command.list` | Permission to use the `/alias list` command. |
 | `simplealias.command.details` | Permission to use the `/alias details` command. |
 | `simplealias.command.reload` | Permission to use the `/alias reload` command. |
-| `simplealias.command.*` | Permission which inherits **all SimpleAlias command permissions**. |
+| `simplealias.command.*` | Permission which inherits **all command permissions**. |
 | `simplealias.use.*` | Permission to use all aliases which require a permission. |
 | `simplealias.bypass.enabledworlds` | Permission to bypass world restrictions of aliases. |
 | `simplealias.bypass.delay` | Permission to bypass delays of aliases. |
 | `simplealias.bypass.cooldown` | Permission to bypass cooldowns of aliases. |
 | `simplealias.bypass.cost` | Permission to bypass costs of aliases. |
-| `simplealias.bypass.*` | Permission which inherits **all SimpleAlias bypass permissions**. |
-| `simplealias.*` | Permission which inherits **all SimpleAlias permissions**. |
+| `simplealias.bypass.*` | Permission which inherits **all bypass permissions**. |
+| `simplealias.*` | Permission which inherits **all permissions**. |
 
 ***
 
