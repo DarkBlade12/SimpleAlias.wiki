@@ -1,6 +1,6 @@
 _Welcome to the wiki for SimpleAlias version **1.6.4**!_
 
-_Click one of the following titles to get to a wiki page:_
+_Click one of the following titles to get to a wiki page._
 
 ***
 
