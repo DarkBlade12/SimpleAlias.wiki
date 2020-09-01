@@ -10,6 +10,7 @@
 * `/alias createaction <name> <action_name> <type> [value]` - Creates a new action with default settings for an alias.
 * `/alias renameaction <name> <action_name> <new_action_name>` - Renames an action of an alias. 
 * `/alias removeaction <name> <action_name>` - Removes an existing action from an alias.
+* `/alias modifyaction <name> <action_name> <setting> <set|add> <value>` - Modifies the value of an action setting of an alias.
 * `/alias list` - Shows a list of all available aliases. 
 * `/alias details <name>` - Shows detailed information about an alias. 
 * `/alias reload [name]` - Reloads the plugin or a single alias. 
