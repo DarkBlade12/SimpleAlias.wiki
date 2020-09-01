@@ -15,4 +15,4 @@ _Click one of the following titles to get to a wiki page._
 
 ***
 
-Francais? https://nefald.fr/wiki/SimpleAlias
+Francais? https://nefald.fr/wiki/SimpleAlias (Version **1.6.2**)
