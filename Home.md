@@ -1,5 +1,6 @@
-_Welcome to the SimpleAlias wiki! The content currently refers to version **1.6.4**._
-_Click one of the following titles to get to a wiki page._
+_Welcome to the SimpleAlias wiki! The content currently refers to version **1.6.4**.
+
+Click one of the following titles to get to a wiki page._
 
 ***
 
