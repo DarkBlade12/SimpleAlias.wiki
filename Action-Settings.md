@@ -17,7 +17,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 
 **Default abbreviation name:** `enwrlds`
 
-**Accepted value:** Valid world names seperated with `,`` ` (**String**)
+**Accepted value:** Valid world names seperated with `,` (**String**)
 
 **Effect:** Determines the worlds in which the action is enabled.
 
@@ -26,7 +26,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 
 **Default abbreviation name:** `enperms`
 
-**Accepted value:** Permission nodes seperated with `,`` ` (**String**)
+**Accepted value:** Permission nodes seperated with `,` (**String**)
 
 **Effect:** Determines the list of permission nodes of which the sender has to have at least one to enable the action.
 
@@ -45,7 +45,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 
 **Default abbreviation name:** `enpar`
 
-**Accepted value:** Parameter matchers `<PARAM@INDEX>` seperated with `,`` ` (**String**)
+**Accepted value:** Parameter matchers `<PARAM@INDEX>` seperated with `,` (**String**)
 
 **Effect:** Determines the list of parameters which have to match in order to enable the action.
 
@@ -118,7 +118,7 @@ The name/path of a setting can be used for the parameter `<setting>` of the comm
 
 **Default abbreviation name:** `msg`
 
-**Accepted value:** Single message or multiple lines (**String** or **List<String>**)
+**Accepted value:** Single message or multiple lines (**String** or **String List**)
 
 **Effect:** Determines the message of the action.
 
